@@ -8,9 +8,9 @@
 * [range](https://github.com/liudl240/PYTHON3/wiki/for%E5%BE%AA%E7%8E%AF "range生成数")
 * [break](https://github.com/liudl240/PYTHON3/wiki/for%E5%BE%AA%E7%8E%AF "break的简单使用")
 ## if 简单判断
-* if
-* if else
-* if elif else
+* [if](https://github.com/liudl240/PYTHON3/wiki/if%E7%9A%84%E7%AE%80%E5%8D%95%E4%BD%BF%E7%94%A8)
+* [if else](https://github.com/liudl240/PYTHON3/wiki/if%E7%9A%84%E7%AE%80%E5%8D%95%E4%BD%BF%E7%94%A8)
+* [if elif else](https://github.com/liudl240/PYTHON3/wiki/if%E7%9A%84%E7%AE%80%E5%8D%95%E4%BD%BF%E7%94%A8)
 ## while 循环
 * while 
 * while else
