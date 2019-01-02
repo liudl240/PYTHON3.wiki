@@ -4,10 +4,13 @@
 * [交互输入](https://github.com/liudl240/PYTHON3/wiki/%E4%BA%A4%E4%BA%92%E8%BE%93%E5%85%A5 "交互输入")
 * [个性化输出](https://github.com/liudl240/PYTHON3/wiki/%E4%BA%A4%E4%BA%92%E8%BE%93%E5%85%A5 "个性化输出")
 ## for 循环
-* for
-* range
-* break
-* continue
+* [for](https://github.com/liudl240/PYTHON3/wiki/for%E5%BE%AA%E7%8E%AF "for循环")
+* [range](https://github.com/liudl240/PYTHON3/wiki/for%E5%BE%AA%E7%8E%AF "range生成数")
+* [break](https://github.com/liudl240/PYTHON3/wiki/for%E5%BE%AA%E7%8E%AF "break的简单使用")
+## if 简单判断
+* if
+* if else
+* if elif else
 ## while 循环
 * while 
 * while else
