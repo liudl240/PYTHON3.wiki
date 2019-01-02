@@ -18,4 +18,4 @@
 * continue
 * sys.exit
 ## getpass
-* getpass.getpass
+* [getpass.getpass](https://github.com/liudl240/PYTHON3/wiki/%E8%BE%93%E5%85%A5%E5%AF%86%E7%A0%81%E6%96%87%E5%AD%97 "交互输入密码")
