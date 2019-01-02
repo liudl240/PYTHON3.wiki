@@ -12,10 +12,9 @@
 * [if else](https://github.com/liudl240/PYTHON3/wiki/if%E7%9A%84%E7%AE%80%E5%8D%95%E4%BD%BF%E7%94%A8)
 * [if elif else](https://github.com/liudl240/PYTHON3/wiki/if%E7%9A%84%E7%AE%80%E5%8D%95%E4%BD%BF%E7%94%A8)
 ## while 循环
-* while 
-* while else
-* break
-* continue
-* sys.exit
+* [while](https://github.com/liudl240/PYTHON3/wiki/while-%E5%BE%AA%E7%8E%AF)
+* [while else](https://github.com/liudl240/PYTHON3/wiki/while-%E5%BE%AA%E7%8E%AF)
+* [break](https://github.com/liudl240/PYTHON3/wiki/while-%E5%BE%AA%E7%8E%AF)
+* [continue](https://github.com/liudl240/PYTHON3/wiki/while-%E5%BE%AA%E7%8E%AFhttps://github.com/liudl240/PYTHON3/wiki/while-%E5%BE%AA%E7%8E%AF)
 ## getpass
 * [getpass.getpass](https://github.com/liudl240/PYTHON3/wiki/%E8%BE%93%E5%85%A5%E5%AF%86%E7%A0%81%E6%96%87%E5%AD%97 "交互输入密码")
