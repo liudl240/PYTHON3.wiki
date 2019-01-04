@@ -19,9 +19,9 @@
 ## getpass
 * [getpass.getpass](https://github.com/liudl240/PYTHON3/wiki/%E8%BE%93%E5%85%A5%E5%AF%86%E7%A0%81%E6%96%87%E5%AD%97 "交互输入密码")
 ## 元组
-[元组的简单使用]()
+[元组的简单使用]("https://github.com/liudl240/PYTHON3/wiki/tuple-%E5%85%83%E7%BB%84%E7%9A%84%E7%AE%80%E5%8D%95%E4%BD%BF%E7%94%A8")
 ## 列表
-[列表的简单使用]()
+[列表的简单使用]("")
 ## 模块
 > 开始对模块的引用
 * os 模块
