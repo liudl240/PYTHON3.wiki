@@ -1,6 +1,6 @@
 # tuple 元组的简单使用
 
-> index
+> index  #查看元组下标
 ```
 tuple1=("1","2","3","4","1")
 print(tuple1.index("1"))
@@ -9,7 +9,7 @@ print(tuple1.index("1"))
 ```
 #0
 ```
-> count
+> count  #统计字符出现在元组中的个数
 ```
 tuple1=("1","2","3","4","1")
 print(tuple1.count("1"))
