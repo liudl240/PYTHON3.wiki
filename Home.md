@@ -22,6 +22,10 @@
 * [元组的简单使用](https://github.com/liudl240/PYTHON3/wiki/tuple-%E5%85%83%E7%BB%84%E7%9A%84%E7%AE%80%E5%8D%95%E4%BD%BF%E7%94%A8 "元组index,count")
 ## 列表
 * [列表的简单使用](https://github.com/liudl240/PYTHON3/wiki/list-%E7%9A%84%E4%BD%BF%E7%94%A8 "list的案例")
+## 字典
+* [字典的简单使用]()
+## 字符串处理
+* [字符的处理]（）
 ## 模块
 > 开始对模块的引用
 * os 模块
