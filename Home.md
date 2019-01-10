@@ -23,7 +23,7 @@
 ## 列表
 * [列表的简单使用](https://github.com/liudl240/PYTHON3/wiki/list-%E7%9A%84%E4%BD%BF%E7%94%A8 "list的案例")
 ## 字典
-* [字典的简单使用]()
+* #[字典的简单使用]()
 ## 字符串处理
 * [字符的处理](https://github.com/liudl240/PYTHON3/wiki/%E5%AF%B9%E5%AD%97%E7%AC%A6%E4%B8%B2%E7%9A%84%E5%A4%84%E7%90%86)
 ## 集合
