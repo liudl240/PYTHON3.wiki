@@ -27,7 +27,7 @@
 ## 字符串处理
 * [字符的处理](https://github.com/liudl240/PYTHON3/wiki/%E5%AF%B9%E5%AD%97%E7%AC%A6%E4%B8%B2%E7%9A%84%E5%A4%84%E7%90%86)
 ## 集合
-> 结合的使用
+> (结合的使用)[https://github.com/liudl240/PYTHON3/wiki/set%E9%9B%86%E5%90%88%E7%9A%84%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95]
 ## 对文件进行操作
 > 对文件的增删改查等常用基础知识
 ## 字符编码
