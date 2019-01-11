@@ -45,7 +45,7 @@
 ## 高阶函数
 > 高阶函数
 ## 装饰器
-> 装饰器
+> [装饰器](https://github.com/liudl240/PYTHON3/wiki/Decorator-%E8%A3%85%E9%A5%B0%E5%99%A8)
 ## 生成器
 > 生成器
 ## 内置函数
