@@ -51,3 +51,55 @@ def test3(name,age):
 
 print(test3("james",23))
 ```
+
+
+> 装饰器带参数，传入
+``
+def auth(type):
+    def indomo(func):
+        if type == "ldap":
+            def domo(*args, **kwargs):
+                input_username = input("input your username:")
+                input_passwd = input("input your  passwd:")
+                username = "james"
+                passwd = "james"
+                if username == input_username and passwd == input_passwd:
+                    res=func(*args,**kwargs)
+                    print("\033[31mwelcome %s \033[0m".center(50,"#")%(username))
+                    return res
+                else:
+                     print("输入用户名密码错误")
+                     sys.exit(10)
+        elif type == "sys":
+            def domo(*args, **kwargs):
+                input_username = input("input your username:")
+                input_passwd = input("input your  passwd:")
+                username = "james"
+                passwd = "james"
+                if username == input_username and passwd == input_passwd:
+                    res=func(*args,**kwargs)
+                    print("\033[31mwelcome %s \033[0m".center(50,"#")%(username))
+                    return res
+                else:
+                     print("输入用户名密码错误")
+                     sys.exit(10)
+        return domo
+    return indomo
+
+
+def index_pages():
+    print("this is index pages".center(50,"#"))
+
+@auth(type="sys")
+def home(username):
+    print("this is home pages".center(50,"&"))
+    return "this is %s home".center(50,"!") %(username)
+@auth(type="ldap")
+def blog():
+    print("this is blog pages".center(50,"@"))
+
+
+index_pages()
+print(home("kebe"))
+blog()
+```
