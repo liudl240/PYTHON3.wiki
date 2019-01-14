@@ -54,7 +54,7 @@ print(test3("james",23))
 
 
 > 装饰器带参数，传入
-``
+```
 def auth(type):
     def indomo(func):
         if type == "ldap":
