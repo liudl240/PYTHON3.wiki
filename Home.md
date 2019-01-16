@@ -49,7 +49,7 @@
 ## 生成器
 * [生成器](https://github.com/liudl240/PYTHON3/wiki/generator%E7%94%9F%E6%88%90%E5%99%A8%E4%BB%8B%E7%BB%8D)
 ## 内置函数
-* 内置函数
+* [内置函数](https://docs.python.org/zh-cn/3/library/functions.html "官网内置函数")
 ## json以及 pickle序列化
 * [json以及 pickle序列化](https://github.com/liudl240/PYTHON3/wiki/json%E4%BB%A5%E5%8F%8A-pickle%E5%BA%8F%E5%88%97%E5%8C%96) 
 ## 递归与迭代器
