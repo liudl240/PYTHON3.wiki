@@ -47,7 +47,7 @@
 ## 装饰器
 > [装饰器](https://github.com/liudl240/PYTHON3/wiki/Decorator-%E8%A3%85%E9%A5%B0%E5%99%A8)
 ## 生成器
-> 生成器
+> [生成器](https://github.com/liudl240/PYTHON3/wiki/generator%E7%94%9F%E6%88%90%E5%99%A8%E4%BB%8B%E7%BB%8D)
 ## 内置函数
 > 内置函数
 ## json以及 pickle序列化
